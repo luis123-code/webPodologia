@@ -182,7 +182,7 @@ const Testimonios = () => {
               transform: visible ? "translateY(0)" : "translateY(20px)"
             }}
           >
-            Más de 735 personas ya confiaron en nosotros
+            Más de 120 personas ya confiaron en nosotros
           </p>
 
           {/* Trust Indicators */}

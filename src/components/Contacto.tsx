@@ -126,34 +126,6 @@ const Contacto = () => {
                 backgroundColor: "#ffffff"
               }}
             >
-              {/* Address */}
-              <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 0" }}>
-                <div
-                  style={{
-                    width: "36px",
-                    height: "36px",
-                    borderRadius: "50%",
-                    backgroundColor: "#e6faf9",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    flexShrink: 0
-                  }}
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22b4ad" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </div>
-                <div>
-                  <p style={{ fontSize: "11px", color: "#64748b", textTransform: "uppercase", margin: "0 0 2px 0" }}>Dirección</p>
-                  <p style={{ fontSize: "14px", fontWeight: 600, color: "#1a1a2e", margin: 0 }}>C. Mártir José Olaya 129, Miraflores</p>
-                </div>
-              </div>
-
-              {/* Divider */}
-              <div style={{ height: "0.5px", backgroundColor: "#e5e7eb" }} />
-
               {/* Phone */}
               <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 0" }}>
                 <div

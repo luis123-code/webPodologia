@@ -227,7 +227,7 @@ const QuienesSomos = () => {
                   fontWeight: 500
                 }}
               >
-                +735 pacientes
+                +120 pacientes
               </span>
               <span
                 style={{

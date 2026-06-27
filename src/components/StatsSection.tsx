@@ -9,7 +9,7 @@ const stats = [
         <circle cx="12" cy="7" r="4" />
       </svg>
     ),
-    number: "735",
+    number: "120",
     label: "Pacientes atendidos"
   },
   {
